@@ -4,10 +4,10 @@ Fichas de classificação por acórdão e banco de trechos do estudo sobre o ODS
 
 ## Conteúdo
 
-- **107 acórdãos/ações** do STF, período de 01/01/2015 a 03/11/2026.
-- Cada trecho lido foi classificado em **N1, N2 ou N3** pela matriz do estudo. Totais: **5.600 trechos classificados** (N1: 24; N2: 2.650; N3: 2.926), **1.823 trechos sem menção** ao tema e **132 descartados**, somando **13.898 pontos** (N1 = 4, N2 = 3, N3 = 2).
+- **107 acórdãos/ações** do STF, período de 01/01/2016 a 03/11/2026.
+- Cada trecho lido foi classificado em **N1, N2 ou N3** pela matriz do estudo. Totais: **5.587 trechos classificados** (N1: 24; N2: 2.641; N3: 2.922), **1.823 trechos sem menção** ao tema e **132 descartados**, somando **13.863 pontos** (N1 = 4, N2 = 3, N3 = 2).
 - `fichas/`: uma ficha HTML por ação (`<CLASSE>_<NÚMERO>.html`, ex.: `ADI_3239.html`), na versão mais recente. Abre offline no navegador; os campos de resposta guardam o estado só no próprio navegador.
-- `dados/trechos_ods1.csv`: o banco de trechos (UTF-8 com BOM, 1 linha por trecho lido, 7.555 linhas, ~22 MB).
+- `dados/trechos_ods1.csv`: o banco de trechos (UTF-8 com BOM, 1 linha por trecho lido, 7.542 linhas, ~22 MB).
 
 ## Colunas de `dados/trechos_ods1.csv`
 
